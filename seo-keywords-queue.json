@@ -54,56 +54,6 @@
       "risk": "普通/待审核"
     },
     {
-      "keyword": "hongkongdoll在哪个传媒",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "Hongkongdoll什么传媒",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "hongkongdoll 森林秘境视频",
-      "group": "视频/播放/观看",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆免费入口",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆过年回家雪千夏",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆md0076免费视频",
-      "group": "视频/播放/观看",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "md0093麻豆张芸熙",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆空姐",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆沈娜娜md0087麻豆区",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆李慕儿md0087麻豆区",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16704,5 +16654,76 @@
       "risk": "普通/待审核"
     }
   ],
-  "published": []
+  "published": [
+    {
+      "keyword": "hongkongdoll在哪个传媒",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/hongkongdoll-media-company-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "Hongkongdoll什么传媒",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/hongkongdoll-media-affiliation/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "hongkongdoll 森林秘境视频",
+      "group": "视频/播放/观看",
+      "risk": "普通/待审核",
+      "article_path": "articles/hongkongdoll-forest-mystery-video-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-brand-search-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆免费入口",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-free-entry-search-safety/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆过年回家雪千夏",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-new-year-home-xueqianxia-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆md0076免费视频",
+      "group": "视频/播放/观看",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-md0076-free-video-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "md0093麻豆张芸熙",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/md0093-madou-zhangyunxi-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆空姐",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-flight-attendant-keyword-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "麻豆沈娜娜md0087麻豆区",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-shennana-md0087-query/index.html",
+      "published_at": "2026-12-11"
+    }
+  ]
 }
