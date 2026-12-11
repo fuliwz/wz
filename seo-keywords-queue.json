@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "孙怡演过的电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "邵音音最惊艳三部电影",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "不说再见电视剧免费观看完整版",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "浪漫的体质电视剧免费观看",
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
@@ -16729,6 +16714,27 @@
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核",
       "article_path": "articles/song-wo-shang-qing-yun-2019-film-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "孙怡演过的电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/sun-yi-tv-works/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "邵音音最惊艳三部电影",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/shao-yinyin-three-films/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "不说再见电视剧免费观看完整版",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/bu-shuo-zai-jian-tv-guide/index.html",
       "published_at": "2026-12-11"
     }
   ]
