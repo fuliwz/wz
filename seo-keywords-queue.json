@@ -4,6 +4,56 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
+      "keyword": "电视剧《别云间》",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "大事件电影高清完整版",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "送我上青云电影完整版免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "孙怡演过的电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "邵音音最惊艳三部电影",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "不说再见电视剧免费观看完整版",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "浪漫的体质电视剧免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "小丑杰希斯莱杰电影高清在线观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "风云2电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
+      "keyword": "幽灵公主电影完整版免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核"
+    },
+    {
       "keyword": "hongkongdoll在哪个传媒",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16654,76 +16704,5 @@
       "risk": "普通/待审核"
     }
   ],
-  "published": [
-    {
-      "keyword": "电视剧《别云间》",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/bie-yun-jian-tv-drama-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "大事件电影高清完整版",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/breaking-news-2004-film-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "送我上青云电影完整版免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/send-me-to-the-clouds-film-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "孙怡演过的电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/sun-yi-tv-dramas-filmography/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "邵音音最惊艳三部电影",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/susan-shaw-notable-film-roles/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "不说再见电视剧免费观看完整版",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/never-say-goodbye-2021-drama-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "浪漫的体质电视剧免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/be-melodramatic-2019-kdrama-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "小丑杰希斯莱杰电影高清在线观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/heath-ledger-joker-dark-knight-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "风云2电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/wind-and-clouds-2-2005-tv-guide/index.html",
-      "published_at": "2026-12-11"
-    },
-    {
-      "keyword": "幽灵公主电影完整版免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核",
-      "article_path": "articles/princess-mononoke-film-guide/index.html",
-      "published_at": "2026-12-11"
-    }
-  ]
+  "published": []
 }
