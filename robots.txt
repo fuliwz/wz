@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuaiboavdianyingwang.top/sitemap.xml
