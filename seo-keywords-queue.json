@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "浪漫的体质电视剧免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "小丑杰希斯莱杰电影高清在线观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "风云2电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "幽灵公主电影完整版免费观看",
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
@@ -16735,6 +16720,27 @@
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核",
       "article_path": "articles/bu-shuo-zai-jian-tv-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "浪漫的体质电视剧免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/lang-man-de-ti-zhi-drama-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "小丑杰希斯莱杰电影高清在线观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/xiao-chou-heath-ledger-film-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "风云2电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/feng-yun-2-tv-series-guide/index.html",
       "published_at": "2026-12-11"
     }
   ]
