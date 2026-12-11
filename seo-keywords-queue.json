@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "电视剧《别云间》",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "大事件电影高清完整版",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "送我上青云电影完整版免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "孙怡演过的电视剧",
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
@@ -16723,6 +16708,27 @@
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核",
       "article_path": "articles/madou-shennana-md0087-query/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "电视剧《别云间》",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/bie-yun-jian-tv-series-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "大事件电影高清完整版",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/da-shi-jian-2004-film-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "送我上青云电影完整版免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/song-wo-shang-qing-yun-2019-film-guide/index.html",
       "published_at": "2026-12-11"
     }
   ]
