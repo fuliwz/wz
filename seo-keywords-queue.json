@@ -4,11 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "幽灵公主电影完整版免费观看",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆李慕儿md0087麻豆区",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -10484,11 +10479,6 @@
       "risk": "成人内容/限制审核"
     },
     {
-      "keyword": "恬妮电影",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "成人突然流鼻血是什么原因",
       "group": "成人影视/分级内容",
       "risk": "成人内容/限制审核"
@@ -10850,11 +10840,6 @@
     },
     {
       "keyword": "我们正年轻电视剧免费观看全集",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "浮世双娇传 电视剧",
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
     },
@@ -16741,6 +16726,27 @@
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核",
       "article_path": "articles/feng-yun-2-tv-series-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "幽灵公主电影完整版免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/ghost-princess-film-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "恬妮电影",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/tian-ni-filmography-guide/index.html",
+      "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "浮世双娇传 电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/fu-shi-shuang-jiao-zhuan-tv-guide/index.html",
       "published_at": "2026-12-11"
     }
   ]
