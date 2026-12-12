@@ -6359,11 +6359,6 @@
       "risk": "普通/待审核"
     },
     {
-      "keyword": "晚婚电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "欧美精品a",
       "group": "地区/类型/待复核",
       "risk": "普通/待审核"
@@ -6407,11 +6402,6 @@
       "keyword": "欧美最猛黑人xxxx李丽珍",
       "group": "地区/类型/待复核",
       "risk": "成人内容/限制审核"
-    },
-    {
-      "keyword": "电影七天",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
     },
     {
       "keyword": "欧美黑白配系列",
@@ -10706,11 +10696,6 @@
     {
       "keyword": "国产精品男男",
       "group": "地区/类型/待复核",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "龙一你要怎样电视剧免费观看",
-      "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
     },
     {
@@ -16748,6 +16733,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/fu-shi-shuang-jiao-zhuan-tv-guide/index.html",
       "published_at": "2026-12-11"
+    },
+    {
+      "keyword": "晚婚电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/wan-hun-tv-series-guide/index.html",
+      "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "电影七天",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/qi-tian-2007-korean-film-guide/index.html",
+      "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "龙一你要怎样电视剧免费观看",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/long-yi-ni-yao-zen-yang-tv-guide/index.html",
+      "published_at": "2026-12-12"
     }
   ]
 }
