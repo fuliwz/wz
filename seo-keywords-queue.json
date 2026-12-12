@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆李慕儿md0087麻豆区",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆md0058林思妤化妆师",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "md0020麻豆原创兔子先生",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "日产精品区至六区在麻豆",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16759,6 +16744,27 @@
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核",
       "article_path": "articles/nv-te-jing-2024-tv-guide/index.html",
+      "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "麻豆李慕儿md0087麻豆区",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-li-muer-md0087-search-guide/index.html",
+      "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "麻豆md0058林思妤化妆师",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-md0058-lin-siyu-keyword-guide/index.html",
+      "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "md0020麻豆原创兔子先生",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/md0020-madou-tuzi-xiansheng-search-guide/index.html",
       "published_at": "2026-12-12"
     }
   ]
