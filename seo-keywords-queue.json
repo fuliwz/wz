@@ -44,11 +44,6 @@
       "risk": "普通/待审核"
     },
     {
-      "keyword": "麻豆传媒最新出品",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆传媒",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16770,6 +16765,13 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-shei-bei-zhuo-2022-police-case-guide/index.html",
       "published_at": "2026-12-12"
+    },
+    {
+      "keyword": "麻豆传媒最新出品",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-zuixin-chupin-information-check/index.html",
+      "published_at": "2026-12-14"
     }
   ]
 }
