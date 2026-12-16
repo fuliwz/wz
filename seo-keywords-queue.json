@@ -10799,16 +10799,6 @@
       "risk": "普通/待审核"
     },
     {
-      "keyword": "《二进制恋爱》电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "念念无明 电视剧",
-      "group": "电影/影院/电视剧",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "西瓜影院网",
       "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
@@ -13521,11 +13511,6 @@
     {
       "keyword": "刘老根第一部第18集免费观看下载",
       "group": "视频/播放/观看",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "大唐情史电影完整",
-      "group": "电影/影院/电视剧",
       "risk": "普通/待审核"
     },
     {
@@ -16774,6 +16759,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-dao-bi-2026-status-guide/index.html",
       "published_at": "2026-12-15"
+    },
+    {
+      "keyword": "《二进制恋爱》电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/er-jin-zhi-lian-ai-tv-series-guide/index.html",
+      "published_at": "2026-12-16"
+    },
+    {
+      "keyword": "念念无明 电视剧",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/nian-nian-wu-ming-tv-series-guide/index.html",
+      "published_at": "2026-12-16"
+    },
+    {
+      "keyword": "大唐情史电影完整",
+      "group": "电影/影院/电视剧",
+      "risk": "普通/待审核",
+      "article_path": "articles/da-tang-qing-shi-tv-series-query-guide/index.html",
+      "published_at": "2026-12-16"
     }
   ]
 }
