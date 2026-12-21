@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆精品卡1卡2卡3网站",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "欠债空姐mdx0012麻豆",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆面试同学妈妈",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆房东与房客",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16810,6 +16795,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-meichuan-guochan-plot-search-guide/index.html",
       "published_at": "2026-12-20"
+    },
+    {
+      "keyword": "麻豆精品卡1卡2卡3网站",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-jingpin-card-123-site-search-guide/index.html",
+      "published_at": "2026-12-21"
+    },
+    {
+      "keyword": "欠债空姐mdx0012麻豆",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-mdx0012-flight-attendant-debt-drama-guide/index.html",
+      "published_at": "2026-12-21"
+    },
+    {
+      "keyword": "麻豆面试同学妈妈",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-classmate-mother-interview-drama-search-guide/index.html",
+      "published_at": "2026-12-21"
     }
   ]
 }
