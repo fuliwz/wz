@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆张芸熙冒雨找前男友",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "赵佳美麻豆md0020路人搭讪",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "张芸熙麻豆md0107刺花椒",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆md0058林思妤完整版",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16822,6 +16807,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-zhangyunxi-comfort-heartbreak-brother-guide/index.html",
       "published_at": "2026-12-22"
+    },
+    {
+      "keyword": "麻豆张芸熙冒雨找前男友",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-zhangyunxi-rain-ex-boyfriend-search-guide/index.html",
+      "published_at": "2026-12-23"
+    },
+    {
+      "keyword": "赵佳美麻豆md0020路人搭讪",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/zhaojiamei-md0020-street-approach-consent-guide/index.html",
+      "published_at": "2026-12-23"
+    },
+    {
+      "keyword": "张芸熙麻豆md0107刺花椒",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/zhangyunxi-md0107-cihuajiao-keyword-guide/index.html",
+      "published_at": "2026-12-23"
     }
   ]
 }
