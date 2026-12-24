@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆md0058林思妤完整版",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆张云熙md0087麻豆区",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆沈芯语md0087麻豆区",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆罗瑾萱md0072",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16828,6 +16813,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/zhangyunxi-md0107-cihuajiao-keyword-guide/index.html",
       "published_at": "2026-12-23"
+    },
+    {
+      "keyword": "麻豆md0058林思妤完整版",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-md0058-lin-siyu-full-version-query-guide/index.html",
+      "published_at": "2026-12-24"
+    },
+    {
+      "keyword": "麻豆张云熙md0087麻豆区",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-zhang-yunxi-md0087-name-code-check-guide/index.html",
+      "published_at": "2026-12-24"
+    },
+    {
+      "keyword": "麻豆沈芯语md0087麻豆区",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-shen-xinyu-md0087-category-query-guide/index.html",
+      "published_at": "2026-12-24"
     }
   ]
 }
