@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆罗瑾萱md0072",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆林思妤中国风旗袍",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆md0035 赵佳美",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆女艺人雅思雪",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16834,6 +16819,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-shen-xinyu-md0087-category-query-guide/index.html",
       "published_at": "2026-12-24"
+    },
+    {
+      "keyword": "麻豆罗瑾萱md0072",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-luojinxuan-md0072-information-check/index.html",
+      "published_at": "2026-12-25"
+    },
+    {
+      "keyword": "麻豆林思妤中国风旗袍",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-lin-siyu-chinese-qipao-query-guide/index.html",
+      "published_at": "2026-12-25"
+    },
+    {
+      "keyword": "麻豆md0035 赵佳美",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-md0035-zhaojiamei-code-query-guide/index.html",
+      "published_at": "2026-12-25"
     }
   ]
 }
