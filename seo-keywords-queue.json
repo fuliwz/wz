@@ -4,21 +4,6 @@
   "repository": "fuliwz/wz",
   "pending": [
     {
-      "keyword": "麻豆传媒蔡晓雨",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
-      "keyword": "麻豆传媒果冻传媒 租赁女友的附加服务 粉色情人",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "成人内容/限制审核"
-    },
-    {
-      "keyword": "麻豆传媒影视入口",
-      "group": "影视品牌/平台/作品系列",
-      "risk": "普通/待审核"
-    },
-    {
       "keyword": "麻豆沈娜娜md0087麻豆",
       "group": "影视品牌/平台/作品系列",
       "risk": "普通/待审核"
@@ -16854,6 +16839,27 @@
       "risk": "普通/待审核",
       "article_path": "articles/madou-beifeng-le-feng-status-check/index.html",
       "published_at": "2026-12-28"
+    },
+    {
+      "keyword": "麻豆传媒蔡晓雨",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-chuanmei-cai-xiaoyu-name-verification/index.html",
+      "published_at": "2026-12-29"
+    },
+    {
+      "keyword": "麻豆传媒果冻传媒 租赁女友的附加服务 粉色情人",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "成人内容/限制审核",
+      "article_path": "articles/madou-guodong-rental-girlfriend-pink-lover-query-guide/index.html",
+      "published_at": "2026-12-29"
+    },
+    {
+      "keyword": "麻豆传媒影视入口",
+      "group": "影视品牌/平台/作品系列",
+      "risk": "普通/待审核",
+      "article_path": "articles/madou-chuanmei-yingshi-entry-source-safety-guide/index.html",
+      "published_at": "2026-12-29"
     }
   ]
 }
